@@ -1,5 +1,7 @@
 # Prax training logic
 
+[![Tests](https://github.com/jorgeboabaid/prax-training-logic/actions/workflows/test.yml/badge.svg)](https://github.com/jorgeboabaid/prax-training-logic/actions/workflows/test.yml)
+
 [Prax](https://prax.vercel.app) is a web app I built to practise Counter-Strike 2: pick a map, train a list of plays, confirm which ones are ready, and see only those during a match.
 
 This repository has the part that decides things, taken from the app. It is plain JavaScript with no dependencies. The plays, clips and images are not here, because some of that material belongs to other people.
